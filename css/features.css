@@ -1,53 +1,16 @@
-/* Основна лінія хедера */
-.header {
-    border-bottom: 1px solid #e7e9fc;
+.features {
+    padding: 120px 0;
 }
 
-/* Контейнер хедера вирівнює три головні елементи */
-.header-container {
+.features-list {
     display: flex;
-    align-items: center;
+    gap: 24px;
 }
 
-/* Зсуваємо навігацію від логотипу */
-.logo {
-    margin-right: 76px;
+.features-item {
+    width: calc((100% - 3 * 24px) / 4);
 }
 
-/* Навігація */
-.header-nav {
-    display: flex;
-    align-items: center;
-}
-
-/* Список посилань навігації */
-.nav-list {
-    display: flex;
-    align-items: center;
-    gap: 40px;
-}
-
-/* Самі посилання з правильними вертикальними падінгами */
-.nav-link {
-    display: block;
-    padding: 24px 0;
-}
-
-/* Блок адрес відштовхуємо в самий правий край */
-.address {
-    margin-left: auto;
-    font-style: normal;
-}
-
-/* Список контактів */
-.address-list {
-    display: flex;
-    align-items: center;
-    gap: 40px;
-}
-
-/* Посилання контактів */
-.address-link {
-    display: block;
-    padding: 24px 0;
+.features-subtitle {
+    margin-bottom: 8px;
 }

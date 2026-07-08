@@ -1,11 +1,10 @@
-/* Базові стилі для всієї сторінки */
+/* Базові стилі */
 body {
     font-family: 'Roboto', sans-serif;
     color: #434455;
     background-color: #ffffff;
 }
 
-/* Спільний утилітарний клас для центрування контенту */
 .container {
     max-width: 1158px;
     padding-left: 15px;
@@ -14,7 +13,6 @@ body {
     margin-right: auto;
 }
 
-/* Скидання стандартних відступів для заголовків та абзаців */
 h1,
 h2,
 h3,
@@ -26,7 +24,6 @@ p {
     margin-bottom: 0;
 }
 
-/* Скидання стилів для списків */
 ul,
 ol {
     list-style-type: none;
@@ -35,20 +32,18 @@ ol {
     padding-left: 0;
 }
 
-/* Скидання для посилань */
 a {
     text-decoration: none;
     color: inherit;
 }
 
-/* Скидання для картинок, щоб не вилазили за рамки */
 img {
     display: block;
     max-width: 100%;
     height: auto;
 }
 
-/* Клас для візуального приховування елементів (для h2 у перевагах) */
+/* Клас для приховування h2 */
 .sr-only {
     position: absolute;
     width: 1px;
