@@ -1,45 +1,21 @@
+/* 1. Відступи для всієї секції */
 .team {
-    background-color: #f4f4fd;
+    background-color: #f4f4fc;
+    /* твій колір фону секції з макета */
+    padding: 120px 0;
 }
 
-.team-title {
-    margin-bottom: 72px;
-    font-size: 36px;
-    font-weight: 700;
-    line-height: 1.11;
-    letter-spacing: 0.02em;
-    text-align: center;
-    text-transform: capitalize;
-    color: #2e2f42;
+/* 3. Перетворюємо картинку команди на блочний елемент */
+.team-img {
+    display: block;
+    max-width: 100%;
+    height: auto;
 }
 
-.team-list {
-    display: flex;
-    gap: 24px;
-}
-
-.team-item {
-    background-color: #ffffff;
-    width: calc((100% - 72px) / 4);
-    border-radius: 0 0 4px 4px;
-}
-
+/* 2. Обгортка тексту під фото (ім'я та посада) */
 .team-content {
-    padding: 32px 0;
-}
-
-.team-name {
-    margin-bottom: 8px;
-    font-size: 20px;
-    font-weight: 500;
-    line-height: 1.2;
-    letter-spacing: 0.02em;
+    padding: 32px 16px;
+    /* 32px зверху/знизу, 16px зліва/справа */
     text-align: center;
-    color: #2e2f42;
-}
-
-.team-position {
-    line-height: 1.5;
-    letter-spacing: 0.02em;
-    text-align: center;
+    /* якщо є border або background-color для цієї обгортки — залишай їх тут */
 }

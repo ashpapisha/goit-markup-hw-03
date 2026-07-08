@@ -1,12 +1,49 @@
-.sr-only {
-    position: absolute;
-    white-space: nowrap;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    border: 0;
-    padding: 0;
-    clip: rect(0 0 0 0);
-    clip-path: inset(100%);
-    margin: -1px;
+/* Базові стилі для всієї сторінки */
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #434455;
+    background-color: #ffffff;
+}
+
+/* Спільний утилітарний клас для центрування контенту */
+.container {
+    max-width: 1158px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Скидання стандартних відступів для заголовків та абзаців */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* Скидання стилів для списків */
+ul,
+ol {
+    list-style-type: none;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-left: 0;
+}
+
+/* Скидання для посилань (про всяк випадок, знадобиться) */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Скидання для картинок, щоб не вилазили за рамки */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
 }
