@@ -1,20 +1,40 @@
-.header-container {
-    display: flex;
-    align-items: center;
-}
-
-/* Робимо відступ між логотипом та навігацією згідно з макетом (зазвичай 76px) */
-.logo {
-    margin-right: 76px;
-}
-
-/* Якщо раніше для .header-nav був заданий display: flex, прибери його, або залиш тільки для центрування, якщо потрібно */
-.header-nav {
-    display: flex;
-    align-items: center;
-}
-
-/* А ось контакти відштовхуємо в самий правий край */
-.address {
+/* Секція Hero з темним фоном і відступами */
+.hero {
+    background-color: #2e2f42;
+    padding: 188px 0;
+    max-width: 1440px;
     margin-left: auto;
+    margin-right: auto;
+}
+
+/* Заголовок Hero */
+.hero-title {
+    font-size: 56px;
+    line-height: 1.07;
+    text-align: center;
+    letter-spacing: 0.02em;
+    color: #ffffff;
+    max-width: 496px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 48px;
+}
+
+/* Кнопка без фіксованої висоти — тільки на паддінгах */
+.hero-btn {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 16px 32px;
+    min-width: 169px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #4d5ae5;
+    color: #ffffff;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.04em;
 }

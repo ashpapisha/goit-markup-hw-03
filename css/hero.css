@@ -1,26 +1,21 @@
-.hero-btn {
-    display: block;
+/* Основна секція Hero на всю ширину з відступами */
+.hero {
+    background-color: #2e2f42;
+    padding: 188px 0;
+    max-width: 1440px;
     margin-left: auto;
     margin-right: auto;
+}
 
-    /* Внутрішні відступи, які вимагає ментор (16px зверху/знизу, 32px зліва/справа) */
-    padding: 16px 32px;
-
-    /* Мінімальна ширина замість фіксованої (перевір у макеті, зазвичай 169px) */
-    min-width: 169px;
-
-    /* ЖОДНИХ height або width тут бути не повинно! */
-
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-
-    /* Твої інші стилі кнопки (шрифт, колір фону, тіні тощо) залишай нижче */
-    background-color: #4d5ae5;
+/* Великий заголовок: центрування тексту, обмеження ширини та марджин до кнопки */
+.hero-title {
+    font-size: 56px;
+    line-height: 1.07;
+    text-align: center;
+    letter-spacing: 0.02em;
     color: #ffffff;
-    font-family: 'Roboto', sans-serif;
-    font-weight: 500;
-    font-size: 16px;
-    line-height: 1.5;
-    letter-spacing: 0.04em;
+    max-width: 496px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 48px;
 }
